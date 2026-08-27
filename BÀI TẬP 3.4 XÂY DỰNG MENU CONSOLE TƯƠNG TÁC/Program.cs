@@ -160,7 +160,6 @@ class Program
 
     static void Main(string[] args)
     {
-        // ========== THÊM DÒNG NÀY ĐỂ HIỂN THỊ TIẾNG VIỆT ==========
         Console.OutputEncoding = System.Text.Encoding.UTF8;
 
         int choice;
